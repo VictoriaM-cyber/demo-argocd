@@ -1,0 +1,11 @@
+apiVersion: route.openshift.io/v1                                         
+kind: Route                                                               
+metadata:                                                                 
+  name: victoria-nginx-demo                                                        
+  labels:                                                                 
+    app: victoria-nginx-demo                                                       
+spec:                                                                     
+  to:                                                                     
+    kind: Service                                                         
+    name: victoria-nginx-demo                                                      
+    weight: 100
